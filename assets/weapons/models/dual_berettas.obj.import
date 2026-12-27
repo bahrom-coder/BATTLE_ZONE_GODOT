@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bekto265bi3rr"
+path="res://.godot/imported/dual_berettas.obj-0b68c8717d497bca172e2f25f409a9bf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/dual_berettas.obj-0b68c8717d497bca172e2f25f409a9bf.mesh"]
+
+source_file="res://assets/weapons/models/dual_berettas.obj"
+dest_files=["res://.godot/imported/dual_berettas.obj-0b68c8717d497bca172e2f25f409a9bf.mesh", "res://.godot/imported/dual_berettas.obj-0b68c8717d497bca172e2f25f409a9bf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

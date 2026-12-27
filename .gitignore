@@ -1,0 +1,8 @@
+# Godot 4
+.godot/
+*.import.tmp
+*.tmp
+build/
+builds/
+export_credentials.cfg
+.DS_Store

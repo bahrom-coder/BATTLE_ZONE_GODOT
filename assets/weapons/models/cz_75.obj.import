@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dtla3guua37u0"
+path="res://.godot/imported/cz_75.obj-5859caa42f48e0bb1c4cdf39324fdcdb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cz_75.obj-5859caa42f48e0bb1c4cdf39324fdcdb.mesh"]
+
+source_file="res://assets/weapons/models/cz_75.obj"
+dest_files=["res://.godot/imported/cz_75.obj-5859caa42f48e0bb1c4cdf39324fdcdb.mesh", "res://.godot/imported/cz_75.obj-5859caa42f48e0bb1c4cdf39324fdcdb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

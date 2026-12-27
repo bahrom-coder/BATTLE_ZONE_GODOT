@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://re58pslts5kp"
+path="res://.godot/imported/p250.obj-304bd3dccb6664fa1e65ca7922527480.mesh"
+
+[deps]
+
+files=["res://.godot/imported/p250.obj-304bd3dccb6664fa1e65ca7922527480.mesh"]
+
+source_file="res://assets/weapons/models/p250.obj"
+dest_files=["res://.godot/imported/p250.obj-304bd3dccb6664fa1e65ca7922527480.mesh", "res://.godot/imported/p250.obj-304bd3dccb6664fa1e65ca7922527480.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
